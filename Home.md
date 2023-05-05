@@ -4,7 +4,9 @@ Welcome to the cab-project-8 wiki!
 
 [Click here to see our Phase 3 report](https://github.com/TCNJ-degoodj/cab-project-8/blob/d57da60e042f1c2c1c3a0855eda6118c079af6f6/docs/Phase%203%20Report.pdf)
 
-[Click here to see our Phase 4 report](https://github.com/TCNJ-degoodj/cab-project-8/blob/main/Phase5/docs/CSC%20315%20Phase%204%20(3).pdf)
+[Click here to see our Phase 4 report](https://github.com/TCNJ-degoodj/cab-project-8/blob/d57da60e042f1c2c1c3a0855eda6118c079af6f6/docs/Phase%204%20Report.pdf)
+
+[Click here to see our Phase 6 final report]()
 
 [Our proposal video] (https://www.youtube.com/watch?v=YO0EUpkoxio)
 
